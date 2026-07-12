@@ -1,0 +1,10 @@
+.DS_Store
+build/
+
+# Event-generated material: never commit these files.
+tanabata_secret_key.txt
+tanabata_commitment.txt
+
+commitment-tool
+tanabata-draw-mac
+tanabata-draw-win.exe
